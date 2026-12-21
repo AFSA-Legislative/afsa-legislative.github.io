@@ -53,7 +53,7 @@ Run these against the live address.
 
 - **Legislative Awareness Week dates:** search the pages for `dates TBD` (Home and Toolkit).
 - **Cosponsor counts and Hill Day figures:** labeled "as of March 2026" on Impact and Platform. Update the label when the figures change.
-- **Star Act page (`star-act.html`):** when the bill is signed, change "Next: Awaiting the President's signature" and replace "When signed" and "after signing" with real dates.
+- **Star Act page (`star-act.html`):** when the bill is signed, change "Next: Awaiting the President's signature" and replace "When signed" and "after signing" with real dates. Then update the Star Act entries on Impact, Platform, and Toolkit, which say it awaits signature.
 - **Bill links:** all point to Congress.gov pages for the 119th Congress.
 - **Contact address:** `milgov3@hqafsa.org` appears in the footer of every page and on Contact.
 

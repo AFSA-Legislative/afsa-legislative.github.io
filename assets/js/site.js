@@ -71,7 +71,8 @@
     btn.hidden = false;
     btn.addEventListener("click", function () {
       var a = btn.closest(".prio-item");
-      copyText(prioText(a) + PRIO_SOURCE, a.querySelector(".points"), btn);
+      var src = btn.getAttribute("data-source");
+      copyText(prioText(a) + (src ? "\n\nSource: " + src : PRIO_SOURCE), a.querySelector(".points"), btn);
     });
   });
   document.querySelectorAll("[data-copy-prio-all]").forEach(function (btn) {
