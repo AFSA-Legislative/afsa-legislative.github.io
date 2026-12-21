@@ -12,6 +12,7 @@ No database, no login, no cookies, no third-party scripts. Fonts are hosted with
 | `toolkit.html` | Chapter toolkit: lookups, scripts and templates, proclamations, follow-up, personal-capacity guidance |
 | `impact.html` | The record, with Congress.gov proof links |
 | `platform.html` | 2026–27 platform focus groups and this year's Hill Day priorities |
+| `star-act.html` | Star Act explainer: what changed, key dates, and every section of the bill. Uses its own `star-act.css` and `star-act.js`, Poppins and Dancing Script fonts, and `star-act-*` images |
 | `contact.html` | Military and Government Relations contact |
 | `404.html` | Shown by GitHub Pages for any missing page |
 | `assets/css/site.css` | All styles (no inline styles, so the security policy stays strict) |
@@ -52,6 +53,7 @@ Run these against the live address.
 
 - **Legislative Awareness Week dates:** search the pages for `dates TBD` (Home and Toolkit).
 - **Cosponsor counts and Hill Day figures:** labeled "as of March 2026" on Impact and Platform. Update the label when the figures change.
+- **Star Act page (`star-act.html`):** when the bill is signed, change "Next: Awaiting the President's signature" and replace "When signed" and "after signing" with real dates.
 - **Bill links:** all point to Congress.gov pages for the 119th Congress.
 - **Contact address:** `milgov3@hqafsa.org` appears in the footer of every page and on Contact.
 
